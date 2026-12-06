@@ -150,7 +150,7 @@ class Binary_Tree:
                 return True
             found = self.find_Child(root.left,value)
             if found != True: 
-               self.find_Child(root.right,value)
+               found = self.find_Child(root.right,value)
 
         return found
     def findSibling(self,root,value,parent):
